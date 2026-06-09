@@ -1,0 +1,36 @@
+{
+  "instances": {
+    "demonotes": {
+      "label": "Notas da Demo",
+      "panel": {
+        "title": "Notas da Demo",
+        "intro": "Este painel exibe informações estáticas de referência para demonstrações do Spring Boot Admin.",
+        "objectives": {
+          "title": "Objetivos da Demo",
+          "items": [
+            "Mostrar o monitoramento centralizado de aplicações Spring Boot",
+            "Demonstrar health checks e integração com endpoints do Actuator",
+            "Destacar a visibilidade operacional entre instâncias"
+          ]
+        },
+        "highlights": {
+          "title": "Recursos Principais",
+          "items": [
+            "Visão geral da instância com saúde, métricas e ambiente",
+            "Acompanhamento de logs e gerenciamento de níveis de log",
+            "Métricas JVM, thread dumps e informações de heap",
+            "Inspeção de propriedades de configuração e beans"
+          ]
+        },
+        "tips": {
+          "title": "Dicas para o Apresentador",
+          "items": [
+            "Comece pela visão de detalhes da instância para mostrar o status geral",
+            "Use o grupo Insights para explorar configuração e dados de runtime",
+            "Altere o health da aplicação de exemplo para mostrar atualizações em tempo real"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "instances": {
+    "demonotes": {
+      "label": "Demo Notes",
+      "panel": {
+        "title": "Demo Notes",
+        "intro": "This panel provides static reference information for Spring Boot Admin demonstrations.",
+        "objectives": {
+          "title": "Demo Objectives",
+          "items": [
+            "Show centralized monitoring of Spring Boot applications",
+            "Demonstrate health checks and actuator endpoint integration",
+            "Highlight operational visibility across instances"
+          ]
+        },
+        "highlights": {
+          "title": "Key Features to Showcase",
+          "items": [
+            "Instance overview with health, metrics, and environment details",
+            "Log file tailing and log level management",
+            "JVM metrics, thread dumps, and heap insights",
+            "Configuration properties and beans inspection"
+          ]
+        },
+        "tips": {
+          "title": "Presenter Tips",
+          "items": [
+            "Start from the instance details view to show overall status",
+            "Use the Insights group to explore configuration and runtime data",
+            "Trigger a health change in the sample app to show live updates"
+          ]
+        }
+      }
+    }
+  }
+}
